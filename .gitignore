@@ -1,0 +1,12 @@
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Fichiers de données (Trop lourds pour GitHub)
+*.csv
+*.xlsx
+__pycache__/
+
+# Fichiers système
+.DS_Store
